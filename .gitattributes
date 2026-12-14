@@ -1,0 +1,9 @@
+/6.12/initramfs/initramfs.img filter=lfs diff=lfs merge=lfs -text
+/6.12/vendor_dlkm/vendor_dlkm.flatten.img filter=lfs diff=lfs merge=lfs -text
+/6.12/vendor_dlkm/vendor_dlkm.img filter=lfs diff=lfs merge=lfs -text
+/6.12/vmlinux filter=lfs diff=lfs merge=lfs -text
+/mainline/dtbs/initramfs.img filter=lfs diff=lfs merge=lfs -text
+/mainline/dtbs/vmlinux filter=lfs diff=lfs merge=lfs -text
+/mainline/initramfs/initramfs.img filter=lfs diff=lfs merge=lfs -text
+/mainline/vendor_dlkm/vendor_dlkm.flatten.img filter=lfs diff=lfs merge=lfs -text
+/mainline/vendor_dlkm/vendor_dlkm.img filter=lfs diff=lfs merge=lfs -text
